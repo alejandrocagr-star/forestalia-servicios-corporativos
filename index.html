@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forestalia | Reto Compliance</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="cabecera">
+        <img src="logo.png" alt="Forestalia" class="logo">
+        <div class="cabecera-texto">
+            FORMACIÓN COMPLIANCE 2026
+        </div>
+    </header>
+
+    <main class="contenedor">
+
+        <!-- PANTALLA DE INICIO -->
+
+        <section id="inicio" class="pantalla portada">
+
+            <span class="etiqueta">RETO INTERACTIVO</span>
+
+            <h1>Dirección &amp;<br>Servicios Corporativos</h1>
+
+            <h2>¿Ponemos a prueba tus conocimientos?</h2>
+
+            <p class="introduccion">
+                Demuestra tu capacidad para identificar riesgos,
+                aplicar controles internos y tomar decisiones
+                responsables en tu actividad profesional.
+            </p>
+
+            <div class="estadisticas-inicio">
+                <div>
+                    <strong>8</strong>
+                    <span>Casos prácticos</span>
+                </div>
+                <div>
+                    <strong>4</strong>
+                    <span>Opciones por caso</span>
+                </div>
+                <div>
+                    <strong>100%</strong>
+                    <span>Compliance</span>
+                </div>
+            </div>
+
+            <button id="comenzar" class="boton-principal">
+                COMENZAR RETO →
+            </button>
+
+            <p class="nota">
+                ISO 37301 · RGPD · LOPDGDD
+            </p>
+
+        </section>
+
+        <!-- PANTALLA DE PREGUNTAS -->
+
+        <section id="juego" class="pantalla oculto">
+
+            <div class="marcador">
+                <span id="contador">Caso 1 de 8</span>
+                <span id="puntuacion">Aciertos: 0</span>
+            </div>
+
+            <div class="barra-progreso">
+                <div id="progreso"></div>
+            </div>
+
+            <div class="tarjeta-pregunta">
+
+                <span id="numero-caso" class="etiqueta">
+                    CASO PRÁCTICO 01
+                </span>
+
+                <h2 id="tema"></h2>
+
+                <p id="pregunta"></p>
+
+                <div id="opciones" class="opciones"></div>
+
+                <div id="resolucion" class="resolucion oculto">
+
+                    <h3 id="resultado-respuesta"></h3>
+
+                    <p id="respuesta-correcta"></p>
+
+                    <div id="explicaciones"></div>
+
+                </div>
+
+                <button id="siguiente"
+                        class="boton-principal oculto">
+                    SIGUIENTE CASO →
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- PANTALLA FINAL -->
+
+        <section id="final" class="pantalla portada oculto">
+
+            <span class="etiqueta">RETO COMPLETADO</span>
+
+            <h1>¡Enhorabuena!</h1>
+
+            <h2>Has finalizado el reto de Compliance</h2>
+
+            <div class="circulo-resultado">
+                <strong id="porcentaje">0%</strong>
+                <span>DE ACIERTOS</span>
+            </div>
+
+            <h2 id="resultado-final"></h2>
+
+            <p id="valoracion"></p>
+
+            <div class="estadisticas-inicio">
+                <div>
+                    <strong id="total-aciertos">0</strong>
+                    <span>Aciertos</span>
+                </div>
+                <div>
+                    <strong id="total-errores">0</strong>
+                    <span>Errores</span>
+                </div>
+                <div>
+                    <strong>8</strong>
+                    <span>Casos completados</span>
+                </div>
+            </div>
+
+            <p class="mensaje-final">
+                El Compliance es responsabilidad de todos.
+                Cada decisión cuenta.
+            </p>
+
+            <button id="reiniciar" class="boton-principal">
+                REPETIR RETO ↻
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        Forestalia · Dirección &amp; Servicios Corporativos
+        · Formación Compliance 2026
+    </footer>
+
+</body>
+</html>
